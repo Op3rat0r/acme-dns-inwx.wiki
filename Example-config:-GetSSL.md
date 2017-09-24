@@ -1,4 +1,4 @@
-Default location for GetSSL's config file: ~/.getssl/getssl.cfg
+Default location for GetSSL's config file: `~/.getssl/getssl.cfg`
 
 Required minimal configuration to use this script:
 
