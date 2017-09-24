@@ -1,9 +1,7 @@
 Required php modules: cURL and XML-RPC
 
 `sudo apt-get install php5-xmlrpc php5-curl`
-
 or
-
 `apt-get install php7.0-xmlrpc php7.0-curl -y`
 
 ## Usage Examples
