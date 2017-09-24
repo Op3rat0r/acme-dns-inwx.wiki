@@ -1,1 +1,1 @@
-Welcome to the acme-dns-inwx wiki!
+[GetSSL Example-config](https://github.com/Op3rat0r/acme-dns-inwx/wiki/Example-config:-GetSSL)
